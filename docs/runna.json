@@ -1,16 +1,6 @@
 {
- "changed": "2026-11-27T01:46:56Z",
+ "changed": "2026-12-04T04:29:49Z",
  "runs": [
-  {
-   "date": "2026-11-05",
-   "title": "Walk Run",
-   "desc": "5 mins walking warm up\n\n6 reps of:\n• 2 mins at a conversational pace, 60s walking\n\n5 mins walking cool down",
-   "id": "COMPLETED_PLAN_WORKOUT-9E324FC4-2504-450C-B7E4-EB3129ACC3E0",
-   "link": "https://club.runna.com/n9Tx/activities?activityId=9E324FC4-2504-450C-B7E4-EB3129ACC3E0",
-   "done": true,
-   "dist": "3.05",
-   "time": "29.3"
-  },
   {
    "date": "2026-11-06",
    "title": "Walk Run • 26m30s",
